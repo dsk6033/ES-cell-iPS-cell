@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ES細胞とiPS細胞 ― 利用方法と現在の使途</title>
+<style>
+  body { font-family: "BIZ UDPGothic", "Yu Gothic", "Hiragino Sans", sans-serif; line-height: 1.7; color: #222; max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.5em; border-bottom: 3px solid #2b6cb0; padding-bottom: 6px; }
+  h2 { font-size: 1.2em; border-left: 6px solid #2b6cb0; padding-left: 8px; margin-top: 2em; }
+  .meta { font-size: 0.9em; color: #555; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #999; padding: 6px 8px; vertical-align: top; }
+  thead th { background: #e6eef8; }
+  tbody th { background: #f5f5f5; text-align: left; }
+  tbody th small { display: block; font-weight: normal; color: #555; }
+  td ul { margin: 0; padding-left: 0; list-style: none; }
+  td li { margin-bottom: 4px; }
+  td li ul { padding-left: 1.2em; }
+  .legend { background: #f8f8f8; border: 1px solid #ddd; padding: 6px 10px; display: inline-block; }
+  .cellfig { display: block; width: 100%; height: auto; margin-top: 8px; }
+  .cellfig.ips { max-width: 340px; }
+  .cellfig.cornea { max-width: 360px; }
+  .ref { border: 2px solid #d98c9a; background: #fff8f9; padding: 4px 16px 12px; margin: 2em 0; border-radius: 6px; }
+  .ref .refhead { border-left: none; padding-left: 0; color: #b03050; margin-top: 0.8em; }
+  h3 { font-size: 1.05em; margin: 1.4em 0 0.4em; }
+  .diagram { display: block; width: 100%; max-width: 640px; height: auto; background: #fff; border: 1px solid #ddd; margin: 6px 0 12px; }
+  .diagram text { font-family: inherit; fill: #222; }
+  .ref table { background: #fff; }
+  .timeline th { white-space: nowrap; width: 7em; }
+  .approved { color: #b7410e; font-weight: bold; }
+  @media print {
+    body { padding: 0; font-size: 10pt; }
+    tr, li { page-break-inside: avoid; }
+    h2 { page-break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<h1>ES細胞とiPS細胞 ― 利用方法と現在の使途</h1>
+<p class="meta">作成：2026-12-19（承認状況は同日にWeb検索で確認）<br>
+対象：高校生物（生物基礎「遺伝子の発現と細胞の分化」／生物「発生と遺伝子発現」「バイオテクノロジー」）</p>
+
+<h2>1. 基本の比較</h2>
+<table>
+<thead><tr><th>観点</th><th>ES細胞（胚性幹細胞）</th><th>iPS細胞（人工多能性幹細胞）</th></tr></thead>
+<tbody>
+<tr><th>つくり方</th><td>受精卵が育った<strong>胚盤胞の内部細胞塊</strong>を取り出して培養<img class="cellfig" src="ES細胞とiPS細胞_図/図1_ヒトの発生とES細胞の分化.png" alt="ヒトの発生とES細胞の分化"></td><td>体細胞（皮膚・血液など）に<strong>初期化因子（山中因子：Oct3/4・Sox2・Klf4・c-Myc）</strong>を導入<img class="cellfig ips" src="ES細胞とiPS細胞_図/図2_iPS細胞の作出.png" alt="iPS細胞の作出"></td></tr>
+<tr><th>樹立</th><td>マウス 1981年（エバンズら）／ヒト 1998年（トムソン）</td><td>マウス 2006年／ヒト 2007年（山中伸弥、2012年ノーベル生理学・医学賞）</td></tr>
+<tr><th>分化能</th><td>多能性（胎盤以外のほぼすべての細胞）</td><td>多能性（ES細胞とほぼ同等）</td></tr>
+<tr><th>倫理的課題</th><td><strong>胚（生命の萌芽）を壊す</strong>ことへの反対</td><td>胚を使わない。ただし生殖細胞づくり・個人の遺伝情報の扱いなどの課題</td></tr>
+<tr><th>拒絶反応</th><td>他人の細胞なので起こりうる（免疫抑制剤が必要）</td><td><strong>本人の細胞なら起こりにくい</strong>。実際は費用・時間の面から、拒絶反応の起こりにくいHLA型の他人の細胞を使う「ストック」方式が中心</td></tr>
+<tr><th>腫瘍化の心配</th><td>未分化細胞が残るとがん化（奇形腫）のおそれ</td><td>同じ＋初期化の過程で遺伝子に異常が入るおそれ</td></tr>
+<tr><th>患者の病気の再現</th><td>難しい</td><td><strong>患者本人の細胞から作れる</strong>ので、病気の細胞をシャーレで再現できる</td></tr>
+</tbody>
+</table>
+
+<p class="meta">図の出典：数研出版『生物』p.222〜223「参考 ES細胞とiPS細胞」図Ⅰ・図Ⅱ・図Ⅲ（図Ⅲは2章の再生医療の欄）</p>
+
+<div class="ref">
+<h2 class="refhead">参考　再生医療の原点 ― 核移植の実験</h2>
+<p><strong>問い：分化した細胞（腸や乳腺の細胞）の核にも、体全体をつくるための遺伝子がすべて残っているのか？</strong><br>
+この問いに答えたのが、ガードンのカエルとウィルムットらのヒツジ「ドリー」の核移植の実験です。どちらも<strong>「卵の細胞質には、分化した細胞の核を受精卵の状態に戻す（初期化する）力がある」</strong>ことを示し、iPS細胞の発想の土台になりました。</p>
+
+<h3>① ガードンのアフリカツメガエルの核移植（1962年）</h3>
+<svg class="diagram" viewBox="0 0 640 230" role="img" aria-label="ガードンの核移植実験の流れ">
+<defs><marker id="ahG" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d5a"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<text x="90" y="18">オタマジャクシの</text>
+<circle cx="90" cy="52" r="24" fill="#fde2c8" stroke="#a0522d"/>
+<circle cx="90" cy="52" r="9" fill="#e07b39"/>
+<text x="90" y="96">小腸の上皮細胞</text>
+<circle cx="90" cy="152" r="30" fill="#fff6d5" stroke="#b8860b"/>
+<circle cx="90" cy="142" r="7" fill="#ccc"/>
+<path d="M82,134 L98,150 M98,134 L82,150" stroke="#c00" stroke-width="2.5"/>
+<text x="90" y="200">未受精卵</text>
+<text x="90" y="216">（紫外線で核を壊す）</text>
+<path d="M116,52 Q200,52 228,88" fill="none" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahG)"/>
+<text x="190" y="40" font-size="12">核だけを取り出して注入</text>
+<path d="M122,152 Q200,152 228,122" fill="none" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahG)"/>
+<circle cx="262" cy="105" r="32" fill="#fff6d5" stroke="#b8860b"/>
+<circle cx="262" cy="105" r="9" fill="#e07b39"/>
+<text x="262" y="158">核を移植した卵</text>
+<line x1="300" y1="105" x2="345" y2="105" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahG)"/>
+<ellipse cx="378" cy="105" rx="20" ry="14" fill="#6b8e23"/>
+<path d="M395,99 Q420,94 438,105 Q420,114 395,111 z" fill="#6b8e23"/>
+<circle cx="368" cy="100" r="2.5" fill="#fff"/>
+<text x="395" y="140">オタマジャクシ</text>
+<line x1="448" y1="105" x2="495" y2="105" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahG)"/>
+<rect x="500" y="82" width="130" height="46" rx="8" fill="#eef6e6" stroke="#6b8e23"/>
+<text x="565" y="101">成体のカエル</text>
+<text x="565" y="119" font-size="11">（一部が育った）</text>
+</g>
+</svg>
+
+<h3>② ヒツジ「ドリー」の核移植（1996年誕生）</h3>
+<svg class="diagram" viewBox="0 0 640 250" role="img" aria-label="クローンヒツジ・ドリーの核移植の流れ">
+<defs><marker id="ahD" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d5a"/></marker></defs>
+<g stroke="#333" stroke-width="2">
+<line x1="33" y1="62" x2="33" y2="76"/><line x1="41" y1="62" x2="41" y2="76"/><line x1="51" y1="62" x2="51" y2="76"/><line x1="59" y1="62" x2="59" y2="76"/>
+<line x1="33" y1="167" x2="33" y2="181"/><line x1="41" y1="167" x2="41" y2="181"/><line x1="51" y1="167" x2="51" y2="181"/><line x1="59" y1="167" x2="59" y2="181"/>
+<line x1="383" y1="117" x2="383" y2="131"/><line x1="391" y1="117" x2="391" y2="131"/><line x1="401" y1="117" x2="401" y2="131"/><line x1="409" y1="117" x2="409" y2="131"/>
+<line x1="543" y1="117" x2="543" y2="131"/><line x1="551" y1="117" x2="551" y2="131"/><line x1="561" y1="117" x2="561" y2="131"/><line x1="569" y1="117" x2="569" y2="131"/>
+</g>
+<g stroke="#555" stroke-width="1.5">
+<ellipse cx="46" cy="55" rx="22" ry="13" fill="#fff"/><ellipse cx="22" cy="46" rx="8" ry="7" fill="#fff"/>
+<ellipse cx="46" cy="160" rx="22" ry="13" fill="#fff"/><ellipse cx="22" cy="151" rx="8" ry="7" fill="#333"/>
+<ellipse cx="396" cy="110" rx="22" ry="13" fill="#fff"/><ellipse cx="372" cy="101" rx="8" ry="7" fill="#333"/>
+<ellipse cx="556" cy="110" rx="22" ry="13" fill="#fff"/><ellipse cx="532" cy="101" rx="8" ry="7" fill="#fff"/>
+</g>
+<g font-size="12" text-anchor="middle">
+<text x="46" y="20">ヒツジA</text>
+<text x="46" y="96">（顔が白い）</text>
+<line x1="72" y1="55" x2="100" y2="55" stroke="#8a6d5a" stroke-width="2" marker-end="url(#ahD)"/>
+<circle cx="125" cy="55" r="20" fill="#fde2c8" stroke="#a0522d"/><circle cx="125" cy="55" r="8" fill="#e07b39"/>
+<text x="125" y="20">乳腺の細胞</text>
+<text x="46" y="125">ヒツジB</text>
+<text x="46" y="200">（顔が黒い）</text>
+<line x1="72" y1="160" x2="98" y2="160" stroke="#8a6d5a" stroke-width="2" marker-end="url(#ahD)"/>
+<circle cx="126" cy="160" r="24" fill="#fff6d5" stroke="#b8860b"/>
+<circle cx="126" cy="160" r="8" fill="none" stroke="#999" stroke-dasharray="3,2"/>
+<text x="126" y="200">未受精卵から</text>
+<text x="126" y="215">核を除く</text>
+<path d="M147,60 Q210,70 240,92" fill="none" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahD)"/>
+<path d="M152,155 Q210,145 240,128" fill="none" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahD)"/>
+<text x="272" y="66" font-size="13">電気刺激で融合</text>
+<circle cx="272" cy="110" r="30" fill="#fff6d5" stroke="#b8860b"/><circle cx="272" cy="110" r="9" fill="#e07b39"/>
+<text x="272" y="160" font-size="13">クローン胚</text>
+<line x1="308" y1="110" x2="352" y2="110" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahD)"/>
+<text x="392" y="70">代理母ヒツジC</text>
+<text x="392" y="150">（顔が黒い）</text>
+<text x="392" y="165">の子宮で育てる</text>
+<line x1="430" y1="110" x2="505" y2="110" stroke="#8a6d5a" stroke-width="2.5" marker-end="url(#ahD)"/>
+<text x="552" y="70" font-size="13" font-weight="bold">ドリー誕生</text>
+<text x="552" y="150">顔が白い</text>
+<text x="552" y="165">＝Aと同じ遺伝子</text>
+</g>
+<text x="320" y="242" font-size="12" text-anchor="middle">277個の融合卵から、生まれたのはドリー1頭だけ</text>
+</svg>
+
+<table>
+<thead><tr><th>観点</th><th>ガードンのカエル</th><th>ヒツジのドリー</th></tr></thead>
+<tbody>
+<tr><th>発表</th><td>1962年（イギリス、ジョン・ガードン）</td><td>1996年7月誕生、1997年発表（イギリス、ロスリン研究所のウィルムットら）</td></tr>
+<tr><th>生物</th><td>アフリカツメガエル（両生類）</td><td>ヒツジ（<strong>哺乳類で初めて</strong>）</td></tr>
+<tr><th>核をとった細胞</th><td>オタマジャクシの小腸の上皮細胞（分化した細胞）</td><td>6歳のヒツジの乳腺の細胞（おとなの体細胞を培養したもの）</td></tr>
+<tr><th>核を入れた卵</th><td>紫外線を当てて核を壊した未受精卵</td><td>別の品種のヒツジの未受精卵から核を除き、電気刺激で細胞と融合</td></tr>
+<tr><th>結果</th><td>成功率は低いが、一部が正常なオタマジャクシになり、成体のカエルまで育ったものもあった</td><td>277個の融合卵のうち、代理母から生まれたのは1頭（ドリー）だけ</td></tr>
+<tr><th>移植した核から育ったことの確かめ方</th><td>核小体が1つしかない系統の核を使い、育った個体の細胞も核小体が1つであることで確認</td><td>ドリーの顔は白く、核を出したヒツジAと同じ。卵を出したヒツジBや代理母Cは顔が黒い</td></tr>
+<tr><th>わかったこと</th><td><strong>核の全能性</strong>：分化した細胞の核にも、個体をつくる遺伝子はすべて残っていて、受精卵の核と同じように1つの個体をつくり出す能力をもつ（遺伝子が失われるのではなく、はたらく遺伝子が切りかわっているだけ）</td><td><strong>哺乳類でも、おとなの体細胞の核が卵の細胞質によって初期化される</strong></td></tr>
+<tr><th>その後</th><td>2012年、山中伸弥とともにノーベル生理学・医学賞</td><td>「卵の中の初期化させる物質がわかれば、卵がなくても初期化できるはず」→ 山中らが4つの遺伝子を見つけ、<strong>iPS細胞</strong>（2006年）へ</td></tr>
+</tbody>
+</table>
+
+<h3>原点から実用化までの流れ</h3>
+<table class="timeline">
+<tbody>
+<tr><th>1962年</th><td>ガードン：カエルの核移植で<strong>核の全能性</strong>を示す（分化した細胞の核にもすべての遺伝子がある）</td></tr>
+<tr><th>1981年</th><td>マウスのES細胞</td></tr>
+<tr><th>1996年</th><td>ドリー誕生（哺乳類のおとなの細胞の核も初期化できる）</td></tr>
+<tr><th>1998年</th><td>ヒトのES細胞（胚を壊すという倫理的課題）</td></tr>
+<tr><th>2006・2007年</th><td>マウス・ヒトのiPS細胞（卵も胚も使わずに、4つの遺伝子で初期化）</td></tr>
+<tr><th>2012年</th><td>ガードンと山中がノーベル生理学・医学賞</td></tr>
+<tr><th>2014年</th><td>iPS細胞から作った網膜の細胞を、世界で初めて人に移植</td></tr>
+<tr><th>2026年</th><td>iPS細胞を使った製品2つを、国が条件・期限付きで承認</td></tr>
+</tbody>
+</table>
+<p class="meta">比べると、<strong>核移植は「卵の力」で初期化</strong>し、<strong>iPS細胞は「4つの遺伝子」で初期化</strong>する。卵も胚も使わずにすむようになったことが、iPS細胞の大きな意味。</p>
+</div>
+
+<h2>2. 利用方法ごとの現在の使途</h2>
+<p class="legend">段階の記号　<strong>◎</strong> 承認（国の製造販売承認）　<strong>○</strong> 治験・臨床研究（人で試している）　<strong>△</strong> 研究段階（動物・細胞）</p>
+<table>
+<thead><tr><th style="width:22%">利用方法</th><th style="width:36%">ES細胞の使途</th><th>iPS細胞の使途</th></tr></thead>
+<tbody>
+<tr>
+<th>① 再生医療<small>分化させた細胞・組織を移植して失われた機能を補う</small></th>
+<td><ul>
+<li>○ パーキンソン病：ドパミン神経前駆細胞（米 BlueRock／バイエル。第3相治験中）</li>
+<li>○ 1型糖尿病：インスリンをつくる膵島細胞（米 バーテックス。第3相、承認申請の準備中）</li>
+<li>○ 加齢黄斑変性：網膜色素上皮（米 Lineage／ロシュ。第2相）</li>
+<li>○ 先天性の代謝異常の乳児：肝細胞（国立成育医療研究センター、2019年に国内初のES細胞の治験）</li>
+<li>（米 ジェロンの脊髄損傷の治験は2011年に中止）</li>
+</ul></td>
+<td><ul>
+<li class="approved">◎ 重症心不全：心筋シート「リハート」（大阪大発 クオリプス）</li>
+<li class="approved">◎ パーキンソン病：ドパミン神経前駆細胞「アムシェプリ」（京都大・住友ファーマ）</li>
+<li>→ どちらも<strong>2026年3月、世界初のiPS細胞製品として条件・期限付き承認</strong>（7年以内に有効性を示して正式承認を得る必要あり）</li>
+<li>○ 加齢黄斑変性：網膜色素上皮（理研、2014年に世界初の移植）</li>
+<li>○ 角膜上皮（大阪大）／脊髄損傷（慶應大）／ひざの軟骨（京都大）／1型糖尿病の膵島シート（京都大）／心筋の細胞塊（慶應大発 ハートシード）<img class="cellfig cornea" src="ES細胞とiPS細胞_図/図3_iPS細胞からの角膜の再生.png" alt="iPS細胞からの角膜の再生"></li>
+</ul></td>
+</tr>
+<tr>
+<th>② 細胞を「薬」として使う<small>血液・免疫細胞を大量につくる</small></th>
+<td><ul><li>△ 赤血球・血小板などの作製研究</li></ul></td>
+<td><ul>
+<li>○ 血小板（京都大、本人のiPS細胞から作って輸血）</li>
+<li>○ がん免疫療法：NKT細胞・T細胞などを作って投与（千葉大・理研など）</li>
+</ul></td>
+</tr>
+<tr>
+<th>③ 創薬・病気のしくみの解明<small>患者の細胞をシャーレで再現し、原因や効く薬を探す</small></th>
+<td><ul><li>△ 遺伝子を改変したES細胞で病気のモデルをつくる</li></ul></td>
+<td><ul>
+<li>○ <strong>患者由来iPS細胞で既存薬の中から効く薬を探す（ドラッグ・リポジショニング）</strong>
+  <ul>
+  <li>・ALS（筋萎縮性側索硬化症）：ボスチニブ（京都大）、ロピニロール（慶應大）で治験</li>
+  <li>・FOP（進行性骨化性線維異形成症）：ラパマイシン（京都大）で治験</li>
+  </ul></li>
+<li>△ アルツハイマー病などの原因解明</li>
+</ul></td>
+</tr>
+<tr>
+<th>④ 薬の安全性・毒性試験<small>人の細胞で副作用を調べ、動物実験を減らす</small></th>
+<td><ul><li>△〜一部実用：心筋細胞・肝細胞での試験</li></ul></td>
+<td><ul><li><strong>実用化</strong>：iPS細胞由来の心筋細胞で、薬が不整脈を起こさないかを調べる試験が国際的に使われ始めている</li></ul></td>
+</tr>
+<tr>
+<th>⑤ 発生のしくみの研究</th>
+<td><ul><li><strong>中心的な道具</strong>：受精卵が体になるまでの遺伝子のはたらき、ノックアウトマウスの作製（2007年ノーベル賞）</li></ul></td>
+<td><ul><li>△ 胚に似た構造（胚モデル）・オルガノイド（ミニ臓器）の研究</li></ul></td>
+</tr>
+<tr>
+<th>⑥ 生殖細胞をつくる研究</th>
+<td><ul><li>△ 精子・卵のもとになる細胞の作製（マウス）</li></ul></td>
+<td><ul><li>△ マウスでは iPS細胞→卵→子どもの誕生に成功（2016年、九州大）。<strong>ヒトで受精させて子をつくることは国の指針で禁止</strong></li></ul></td>
+</tr>
+</tbody>
+</table>
+
+<h2>3. ひと目でわかる結論</h2>
+<ul>
+<li><strong>再生医療の「実用化」はiPS細胞が先に到達</strong>（2026年3月、日本で2製品が条件付き承認）。ES細胞は海外で第3相まで進んでいるが、承認された製品はまだない（2026年12月時点）。</li>
+<li><strong>iPS細胞ならではの強み＝③創薬</strong>。患者本人の細胞から「病気の細胞」をつくれるのはiPS細胞だけ。</li>
+<li><strong>ES細胞は今も研究の基準（ものさし）</strong>。iPS細胞が本当に多能性をもつかは、ES細胞と比べて確かめる。</li>
+<li>どちらも残る課題：<strong>腫瘍化</strong>、<strong>費用</strong>、<strong>有効性の確認</strong>（条件付き承認は「効果がはっきりしなければ取り消し」もありうる）。</li>
+</ul>
+
+<h2>4. 授業での使い方のヒント</h2>
+<ul>
+<li>生物基礎「細胞の分化」で、<strong>「どの細胞にもすべての遺伝子があるのに、なぜ皮膚は皮膚なのか」</strong>→「では皮膚の細胞を元に戻せるか？」の流れでiPS細胞につなげる。</li>
+<li>表1の「倫理的課題」「拒絶反応」の行を空欄にして、生徒に埋めさせる比較ワークにも使える。</li>
+<li>2026年3月の承認は、生徒が「ニュースで聞いた」ことのある時事ネタとして導入に使える。</li>
+</ul>
+
+<h2>出典（2026-12-19 確認）</h2>
+<ul>
+<li><a href="https://scienceportal.jst.go.jp/stories/20260318_s01/">iPS細胞使用の再生医療製品、国が初めて承認（JST サイエンスポータル、2026-03-18）</a></li>
+<li><a href="https://business.nikkei.com/atcl/gen/19/00626/022000016/">厚労省部会、iPS細胞を使った2製品の「仮免許」を了承（日経ビジネス）</a></li>
+<li><a href="https://www.pharmavoice.com/news/stem-cell-therapy-vertex-pharma-drug-genentech/757243/">Are stem cell therapies ready for pharma's prime time?（PharmaVoice）</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OpRegen">OpRegen（Wikipedia）</a></li>
+<li>上記以外（各大学の臨床研究、ALS・FOPの治験、成育医療研究センターの治験など）は2026年6月までの知識による。授業で数字や段階を示すときは、各機関の発表で確かめること。</li>
+</ul>
+
+</body>
+</html>
