@@ -19,7 +19,8 @@
   td li ul { padding-left: 1.2em; }
   .legend { background: #f8f8f8; border: 1px solid #ddd; padding: 6px 10px; display: inline-block; }
   .cellfig { display: block; width: 100%; height: auto; margin-top: 8px; }
-  .cellfig.ips { max-width: 340px; }
+  .cellfig.ips { max-width: 360px; }
+  svg.cellfig text { font-family: inherit; fill: #222; }
   .cellfig.cornea { max-width: 360px; }
   .ref { border: 2px solid #d98c9a; background: #fff8f9; padding: 4px 16px 12px; margin: 2em 0; border-radius: 6px; }
   .ref .refhead { border-left: none; padding-left: 0; color: #b03050; margin-top: 0.8em; }
@@ -44,9 +45,78 @@
 
 <h2>1. 基本の比較</h2>
 <table>
-<thead><tr><th>観点</th><th>ES細胞（胚性幹細胞）</th><th>iPS細胞（人工多能性幹細胞）</th></tr></thead>
+<thead><tr><th style="width:12%">観点</th><th style="width:44%">ES細胞（胚性幹細胞）</th><th style="width:44%">iPS細胞（人工多能性幹細胞）</th></tr></thead>
 <tbody>
-<tr><th>つくり方</th><td>受精卵が育った<strong>胚盤胞の内部細胞塊</strong>を取り出して培養<img class="cellfig" src="ES細胞とiPS細胞_図/図1_ヒトの発生とES細胞の分化.png" alt="ヒトの発生とES細胞の分化"></td><td>体細胞（皮膚・血液など）に<strong>初期化因子（山中因子：Oct3/4・Sox2・Klf4・c-Myc）</strong>を導入<img class="cellfig ips" src="ES細胞とiPS細胞_図/図2_iPS細胞の作出.png" alt="iPS細胞の作出"></td></tr>
+<tr><th>つくり方</th><td>受精卵が育った<strong>胚盤胞の内部細胞塊</strong>を取り出して培養<svg class="cellfig" viewBox="0 0 400 320" role="img" aria-label="ヒトの初期発生とES細胞の作製・分化">
+<defs><marker id="ahE" viewBox="0 0 10 10" markerWidth="4" markerHeight="4" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d5a"/></marker></defs>
+<g stroke="#8a6d5a" stroke-width="2" marker-end="url(#ahE)">
+<line x1="58" y1="45" x2="78" y2="45"/><line x1="133" y1="45" x2="153" y2="45"/><line x1="208" y1="45" x2="228" y2="45"/><line x1="283" y1="45" x2="303" y2="45"/>
+</g>
+<g stroke="#b8a040" stroke-width="1.2">
+<circle cx="32" cy="45" r="22" fill="#fbf3c8"/><circle cx="32" cy="45" r="5" fill="#e8a07a" stroke="none"/>
+<circle cx="107" cy="45" r="22" fill="#fffdf0"/><circle cx="98" cy="45" r="10" fill="#fbf3c8"/><circle cx="116" cy="45" r="10" fill="#fbf3c8"/>
+<circle cx="182" cy="45" r="22" fill="#fffdf0"/><circle cx="174" cy="37" r="8.5" fill="#fbf3c8"/><circle cx="190" cy="37" r="8.5" fill="#fbf3c8"/><circle cx="174" cy="53" r="8.5" fill="#fbf3c8"/><circle cx="190" cy="53" r="8.5" fill="#fbf3c8"/>
+<circle cx="257" cy="45" r="22" fill="#fffdf0"/>
+<circle cx="257" cy="45" r="6" fill="#fbf3c8"/><circle cx="268" cy="45" r="6" fill="#fbf3c8"/><circle cx="246" cy="45" r="6" fill="#fbf3c8"/><circle cx="262" cy="35" r="6" fill="#fbf3c8"/><circle cx="252" cy="35" r="6" fill="#fbf3c8"/><circle cx="262" cy="55" r="6" fill="#fbf3c8"/><circle cx="252" cy="55" r="6" fill="#fbf3c8"/>
+</g>
+<circle cx="345" cy="45" r="24" fill="#eaf5fb" stroke="#c49a6c" stroke-width="4"/>
+<ellipse cx="357" cy="45" rx="9" ry="14" fill="#d9826a"/>
+<line x1="360" y1="32" x2="372" y2="14" stroke="#555"/>
+<g font-size="12" text-anchor="middle">
+<text x="32" y="84">受精卵</text><text x="107" y="84">2細胞期</text><text x="182" y="84">4細胞期</text><text x="257" y="84">桑実胚</text><text x="345" y="84">胚盤胞</text>
+<text x="395" y="11" text-anchor="end">内部細胞塊</text>
+</g>
+<path d="M345,92 L345,128" stroke="#2a9d8f" stroke-width="3" fill="none" marker-end="url(#ahE)"/>
+<text x="338" y="114" font-size="11" text-anchor="end">内部細胞塊を取り出す</text>
+<ellipse cx="335" cy="160" rx="42" ry="12" fill="#cfe6f3" stroke="#6a9fb5"/><ellipse cx="335" cy="155" rx="42" ry="12" fill="#e8f4fa" stroke="#6a9fb5"/>
+<g fill="#d9826a"><circle cx="322" cy="155" r="4"/><circle cx="332" cy="153" r="4"/><circle cx="342" cy="156" r="4"/><circle cx="351" cy="153" r="4"/></g>
+<text x="335" y="188" font-size="12" text-anchor="middle">培養</text>
+<path d="M290,155 L215,155" stroke="#2a9d8f" stroke-width="3" fill="none" marker-end="url(#ahE)"/>
+<text x="252" y="143" font-size="10.5" text-anchor="middle">多能性と分裂能を</text>
+<text x="252" y="176" font-size="10.5" text-anchor="middle">もつ細胞を選ぶ</text>
+<ellipse cx="165" cy="160" rx="42" ry="12" fill="#cfe6f3" stroke="#6a9fb5"/><ellipse cx="165" cy="155" rx="42" ry="12" fill="#e8f4fa" stroke="#6a9fb5"/>
+<g fill="#e07b39"><circle cx="160" cy="153" r="3.5"/><circle cx="167" cy="152" r="3.5"/><circle cx="163" cy="158" r="3.5"/><circle cx="170" cy="157" r="3.5"/></g>
+<text x="165" y="188" font-size="13" font-weight="bold" text-anchor="middle">ES細胞</text>
+<path d="M165,196 L165,222" stroke="#8a6d5a" stroke-width="2.5" fill="none" marker-end="url(#ahE)"/>
+<text x="175" y="214" font-size="11">分化誘導</text>
+<rect x="5" y="228" width="390" height="88" rx="6" fill="#e3f1f8" stroke="#9cc6dc"/>
+<text x="14" y="246" font-size="11">ES細胞から分化した細胞の例</text>
+<ellipse cx="55" cy="275" rx="16" ry="10" fill="#d9534f"/><ellipse cx="55" cy="275" rx="8" ry="4" fill="#ec8a87"/>
+<g transform="rotate(-20 145 275)"><rect x="120" y="268" width="50" height="14" rx="4" fill="#e49a8a"/>
+<g stroke="#b5655a" stroke-width="1"><line x1="127" y1="268" x2="127" y2="282"/><line x1="133" y1="268" x2="133" y2="282"/><line x1="139" y1="268" x2="139" y2="282"/><line x1="145" y1="268" x2="145" y2="282"/><line x1="151" y1="268" x2="151" y2="282"/><line x1="157" y1="268" x2="157" y2="282"/><line x1="163" y1="268" x2="163" y2="282"/></g></g>
+<g stroke="#a85a7a" stroke-width="1.5" fill="none"><path d="M228,272 l-10,-10 M228,272 l-12,4 M228,272 l-4,-13 M228,272 L285,282 l6,-6 M285,282 l6,4"/></g>
+<circle cx="228" cy="272" r="6" fill="#f3c6d3" stroke="#a85a7a"/>
+<polygon points="340,262 356,266 360,280 348,290 332,286 328,271" fill="#f7dfa0" stroke="#c9a040"/><circle cx="344" cy="276" r="4.5" fill="#d98c6a"/>
+<g font-size="11.5" text-anchor="middle"><text x="55" y="306">血球</text><text x="145" y="306">心筋細胞</text><text x="250" y="306">神経細胞</text><text x="344" y="306">肝細胞</text></g>
+</svg></td><td>体細胞（皮膚・血液など）に<strong>初期化因子（山中因子：Oct3/4・Sox2・Klf4・c-Myc）</strong>を導入<svg class="cellfig ips" viewBox="0 0 360 290" role="img" aria-label="iPS細胞の作製">
+<defs><marker id="ahI" viewBox="0 0 10 10" markerWidth="4" markerHeight="4" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d5a"/></marker></defs>
+<g fill="#f3d3b0" stroke="#c9a27e" stroke-width="1.5">
+<circle cx="60" cy="24" r="12"/>
+<rect x="47" y="39" width="26" height="46" rx="9"/>
+<rect x="36" y="42" width="9" height="38" rx="4"/><rect x="75" y="42" width="9" height="38" rx="4"/>
+<rect x="49" y="82" width="10" height="40" rx="4"/><rect x="61" y="82" width="10" height="40" rx="4"/>
+</g>
+<circle cx="80" cy="66" r="4" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+<text x="92" y="62" font-size="12">皮膚などの</text>
+<text x="92" y="77" font-size="12">体細胞を採取</text>
+<path d="M60,130 L60,168" stroke="#8a6d5a" stroke-width="2.5" fill="none" marker-end="url(#ahI)"/>
+<ellipse cx="60" cy="200" rx="45" ry="13" fill="#cfe6f3" stroke="#6a9fb5"/><ellipse cx="60" cy="195" rx="45" ry="13" fill="#e8f4fa" stroke="#6a9fb5"/>
+<g fill="#e4a27f" stroke="#b7704f" stroke-width="0.8"><ellipse cx="44" cy="195" rx="6" ry="3.5"/><ellipse cx="58" cy="192" rx="6" ry="3.5"/><ellipse cx="72" cy="196" rx="6" ry="3.5"/><ellipse cx="52" cy="200" rx="6" ry="3.5"/><ellipse cx="66" cy="201" rx="6" ry="3.5"/></g>
+<text x="60" y="230" font-size="12" text-anchor="middle">体細胞を培養</text>
+<path d="M112,195 L228,195" stroke="#8a6d5a" stroke-width="2.5" fill="none" marker-end="url(#ahI)"/>
+<text x="170" y="180" font-size="12" text-anchor="middle">4つの遺伝子を導入</text>
+<text x="170" y="213" font-size="10.5" text-anchor="middle">（山中因子）</text>
+<ellipse cx="285" cy="200" rx="45" ry="13" fill="#cfe6f3" stroke="#6a9fb5"/><ellipse cx="285" cy="195" rx="45" ry="13" fill="#e8f4fa" stroke="#6a9fb5"/>
+<g fill="#e4a27f" stroke="#b7704f" stroke-width="0.8"><ellipse cx="269" cy="195" rx="6" ry="3.5"/><ellipse cx="283" cy="192" rx="6" ry="3.5"/><ellipse cx="297" cy="196" rx="6" ry="3.5"/><ellipse cx="277" cy="200" rx="6" ry="3.5"/><ellipse cx="291" cy="201" rx="6" ry="3.5"/></g>
+<text x="285" y="230" font-size="12" text-anchor="middle">遺伝子が入った細胞</text>
+<path d="M285,178 L285,98" stroke="#2a9d8f" stroke-width="3" fill="none" marker-end="url(#ahI)"/>
+<text x="275" y="132" font-size="11.5" text-anchor="end">初期化された</text>
+<text x="275" y="147" font-size="11.5" text-anchor="end">細胞を選ぶ</text>
+<ellipse cx="285" cy="75" rx="45" ry="13" fill="#cfe6f3" stroke="#6a9fb5"/><ellipse cx="285" cy="70" rx="45" ry="13" fill="#e8f4fa" stroke="#6a9fb5"/>
+<g fill="#e07b39"><circle cx="280" cy="68" r="3.5"/><circle cx="287" cy="67" r="3.5"/><circle cx="283" cy="73" r="3.5"/><circle cx="290" cy="72" r="3.5"/></g>
+<text x="285" y="45" font-size="13" font-weight="bold" text-anchor="middle">iPS細胞</text>
+<text x="180" y="275" font-size="11.5" text-anchor="middle">卵も胚も使わずに、多能性をもつ細胞ができる</text>
+</svg></td></tr>
 <tr><th>樹立</th><td>マウス 1981年（エバンズら）／ヒト 1998年（トムソン）</td><td>マウス 2006年／ヒト 2007年（山中伸弥、2012年ノーベル生理学・医学賞）</td></tr>
 <tr><th>分化能</th><td>多能性（胎盤以外のほぼすべての細胞）</td><td>多能性（ES細胞とほぼ同等）</td></tr>
 <tr><th>倫理的課題</th><td><strong>胚（生命の萌芽）を壊す</strong>ことへの反対</td><td>胚を使わない。ただし生殖細胞づくり・個人の遺伝情報の扱いなどの課題</td></tr>
@@ -56,7 +126,7 @@
 </tbody>
 </table>
 
-<p class="meta">図の出典：数研出版『生物』p.222〜223「参考 ES細胞とiPS細胞」図Ⅰ・図Ⅱ・図Ⅲ（図Ⅲは2章の再生医療の欄）</p>
+<p class="meta">図は、数研出版『生物』p.222〜223「参考 ES細胞とiPS細胞」の図を参考に作図した（角膜の図は2章の再生医療の欄）。</p>
 
 <div class="ref">
 <h2 class="refhead">参考　再生医療の原点 ― 核移植の実験</h2>
@@ -188,7 +258,33 @@
 <li class="approved">◎ パーキンソン病：ドパミン神経前駆細胞「アムシェプリ」（京都大・住友ファーマ）</li>
 <li>→ どちらも<strong>2026年3月、世界初のiPS細胞製品として条件・期限付き承認</strong>（7年以内に有効性を示して正式承認を得る必要あり）</li>
 <li>○ 加齢黄斑変性：網膜色素上皮（理研、2014年に世界初の移植）</li>
-<li>○ 角膜上皮（大阪大）／脊髄損傷（慶應大）／ひざの軟骨（京都大）／1型糖尿病の膵島シート（京都大）／心筋の細胞塊（慶應大発 ハートシード）<img class="cellfig cornea" src="ES細胞とiPS細胞_図/図3_iPS細胞からの角膜の再生.png" alt="iPS細胞からの角膜の再生"></li>
+<li>○ 角膜上皮（大阪大）／脊髄損傷（慶應大）／ひざの軟骨（京都大）／1型糖尿病の膵島シート（京都大）／心筋の細胞塊（慶應大発 ハートシード）<svg class="cellfig cornea" viewBox="0 0 420 225" role="img" aria-label="iPS細胞から作った角膜の細胞のシートの移植">
+<defs><marker id="ahC" viewBox="0 0 10 10" markerWidth="4" markerHeight="4" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d5a"/></marker></defs>
+<text x="60" y="16" font-size="12" font-weight="bold" text-anchor="middle">iPS細胞</text>
+<ellipse cx="60" cy="40" rx="42" ry="12" fill="#cfe6f3" stroke="#6a9fb5"/><ellipse cx="60" cy="35" rx="42" ry="12" fill="#e8f4fa" stroke="#6a9fb5"/>
+<g fill="#e07b39"><circle cx="55" cy="33" r="3.5"/><circle cx="62" cy="32" r="3.5"/><circle cx="58" cy="38" r="3.5"/><circle cx="65" cy="37" r="3.5"/></g>
+<path d="M60,58 L60,122" stroke="#8a6d5a" stroke-width="2.5" fill="none" marker-end="url(#ahC)"/>
+<text x="68" y="86" font-size="11.5">分化誘導</text>
+<text x="68" y="101" font-size="11.5">・培養</text>
+<ellipse cx="60" cy="150" rx="45" ry="13" fill="#cfe6f3" stroke="#6a9fb5"/><ellipse cx="60" cy="145" rx="45" ry="13" fill="#e8f4fa" stroke="#6a9fb5"/>
+<ellipse cx="60" cy="145" rx="32" ry="8" fill="#f0b49a" stroke="#c98468"/>
+<text x="60" y="180" font-size="11.5" text-anchor="middle">角膜になる細胞を</text>
+<text x="60" y="195" font-size="11.5" text-anchor="middle">含むシート</text>
+<path d="M100,135 Q170,60 238,102" stroke="#8a6d5a" stroke-width="2.5" fill="none" marker-end="url(#ahC)"/>
+<text x="160" y="62" font-size="11.5" text-anchor="middle">シートを眼の表面に移植</text>
+<circle cx="330" cy="115" r="65" fill="#fcfcfc" stroke="#888" stroke-width="1.5"/>
+<path d="M362,58 A62,62 0 0 1 362,172" fill="none" stroke="#e08f8f" stroke-width="3"/>
+<rect x="392" y="108" width="24" height="14" rx="3" fill="#f3d3b0" stroke="#c9a27e"/>
+<path d="M271,86 Q246,115 271,144" fill="#eef8fd" stroke="#5b9bbf" stroke-width="2"/>
+<path d="M271,86 Q252,115 271,144" fill="none" stroke="#e07b39" stroke-width="2.5" stroke-dasharray="4,2"/>
+<rect x="279" y="82" width="5" height="12" fill="#8b5a2b"/><rect x="279" y="136" width="5" height="12" fill="#8b5a2b"/>
+<ellipse cx="292" cy="115" rx="10" ry="22" fill="#cde8f7" stroke="#6a9fb5"/>
+<line x1="256" y1="132" x2="236" y2="168" stroke="#555"/>
+<text x="236" y="182" font-size="11.5" text-anchor="middle">角膜</text>
+<line x1="296" y1="96" x2="318" y2="34" stroke="#555"/>
+<text x="318" y="28" font-size="11.5" text-anchor="middle">水晶体（レンズ）</text>
+<text x="330" y="208" font-size="12" text-anchor="middle">患者の眼球（断面）</text>
+</svg></li>
 </ul></td>
 </tr>
 <tr>
